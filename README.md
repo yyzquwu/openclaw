@@ -1,3 +1,7 @@
+> **My fork of [OpenClaw](https://github.com/openclaw/openclaw)**
+>
+> I proposed [loading precomputed help earlier](https://github.com/openclaw/openclaw/pull/89628) for commands like `openclaw doctor --help`. My other pull requests cover [retrying a local gateway check once during startup](https://github.com/openclaw/openclaw/pull/90142) and [reusing the ANSI scanner when shortening terminal output](https://github.com/openclaw/openclaw/pull/90464).
+
 # 🦞 OpenClaw — Personal AI Assistant
 
 <p align="center">
